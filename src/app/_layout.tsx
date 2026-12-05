@@ -4,7 +4,7 @@ export default function RootLayout() {
   return (
     <Stack>
       <Stack.Screen name="(tabs)" options={{ headerShown: false }}>
-        <Stack.Header></Stack.Header>
+        <Stack.Header hidden={true}></Stack.Header>
       </Stack.Screen>
     </Stack>
   );
